@@ -1,0 +1,56 @@
+--- YENİ REZERVASYON ---\nTarih: 2026-06-12 10:14:32\nYeni bir rezervasyon talebi aldınız.
+
+Müşteri Bilgileri:
+İsim: Babak
+Telefon: 05314521550
+
+Rezervasyon Detayları:
+Tarih: 2026-06-18
+Saat: 11:16
+Kişi Sayısı: 3
+Oturma Tercihi: outdoor
+
+\n----------------------\n\n--- YENİ REZERVASYON ---
+Tarih: 2026-06-12 10:21:39
+YENİ REZERVASYON
+
+Müşteri: Babak
+Telefon: 05314521550
+
+Tarih: 2026-06-11
+Saat: 11:23
+Kişi Sayısı: 3
+Oturma Tercihi: outdoor
+
+----------------------
+
+--- YENİ REZERVASYON ---
+Tarih: 2026-06-12 10:32:14
+YENİ REZERVASYON
+
+Müşteri: Babak
+Telefon: 05314521550
+
+Tarih: 2026-06-11
+Saat: 11:34
+Kişi Sayısı: 4
+Oturma Tercihi: outdoor
+
+----------------------
+
+--- YENİ REZERVASYON ---
+Tarih: 2026-06-12 10:35:59
+YENİ REZERVASYON
+
+Müşteri: Babak
+Telefon: 05314521550
+
+Tarih: 2026-06-04
+Saat: 11:37
+Kişi Sayısı: 4
+Oturma Tercihi: outdoor
+
+Notlar:
+ölölö
+----------------------
+
